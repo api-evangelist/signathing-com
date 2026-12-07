@@ -66,19 +66,20 @@
 
 Signathing is a free e-signature service. Upload a PDF, place the fields, and send private signing links by email or text; signers need no account. Each signed document comes back as a certified PDF with an audit trail, and every signing event is entered in a public hash-chained evidence log. Sending and signing in the web app is free with no document cap, up to 25 signers on each document. The REST API, webhooks and a remote MCP server are free for the first 100 documents a month and metered from a prepaid balance after that.
 
-**Areas:** E-Signature · Free · Document Management · Electronic Signatures · API · Business Tools · Free Service
+**Areas:** Company · E-Signature · Free · Document Management · API · Webhooks · MCP
 
 ## Signathing on APIs.io
 
 Everything profiled for Signathing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/signathing-com/](https://apis.io/providers/signathing-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (6)
 
-- [Signathing API](https://apis.io/apis/signathing-com/signathing-api/) — Signathing API for e‑signature operations.
-- [Signathing Account API](https://apis.io/apis/signathing-com/signathing-com-account-api/) — The Account API from Signathing — 1 operation(s) for account.
-- [Signathing Documents API](https://apis.io/apis/signathing-com/signathing-com-documents-api/) — The Documents API from Signathing — 7 operation(s) for documents.
-- [Signathing Templates API](https://apis.io/apis/signathing-com/signathing-com-templates-api/) — The Templates API from Signathing — 4 operation(s) for templates.
-- [Signathing Usage API](https://apis.io/apis/signathing-com/signathing-com-usage-api/) — The Usage API from Signathing — 1 operation(s) for usage.
+- [Signathing API](https://apis.io/apis/signathing-com/signathing-api/) — Signathing REST API (base https://signathing.com/api/v1) for sending PDFs for e-signature, tracking signers and retrieving certified PDFs and evidence, with…
+- [Signathing MCP Server](https://apis.io/apis/signathing-com/signathing-mcp/) — Remote MCP server (Streamable HTTP) exposing Signathing sending, document status, evidence and signature-code verification as tools; sign in with OAuth or…
+- [Signathing Account API](https://apis.io/apis/signathing-com/signathing-com-account-api/) — The Account API from Signathing, for account.
+- [Signathing Documents API](https://apis.io/apis/signathing-com/signathing-com-documents-api/) — The Documents API from Signathing, for documents.
+- [Signathing Templates API](https://apis.io/apis/signathing-com/signathing-com-templates-api/) — The Templates API from Signathing, for templates.
+- [Signathing Usage API](https://apis.io/apis/signathing-com/signathing-com-usage-api/) — The Usage API from Signathing, for usage.
 
 ### Published properties
 
@@ -103,12 +104,6 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Signathing Com Context](https://apis.io/jsonld/signathing-com/signathing-com-context/)
 
-#### Overlays (1)
-
-OpenAPI overlays, including conversational phrasing for each operation.
-
-- [Signathing Openapi Overlay](https://apis.io/overlays/signathing-com/signathing-com-openapi-overlay/)
-
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -130,6 +125,12 @@ Published plans, tiers and prices.
 
 - [Signathing Plans Pricing](https://apis.io/plans/signathing-com/signathing-com-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Signathing Rate Limits](https://apis.io/rate-limits/signathing-com/signathing-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -140,24 +141,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://signathing.com/support)
 - [Blog](https://signathing.com/blog)
 - [Security](https://signathing.com/security)
-- [Compliance](https://signathing.com/security)
 - [Terms of service](https://signathing.com/terms)
 - [Privacy policy](https://signathing.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 59.2** — strong · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 59.4** — strong · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 55.0 |
+| Discoverability | 85.0 |
+| Contract quality | 61.9 |
 | Contract governance | 79.1 |
-| Operational transparency | 10.5 |
+| Operational transparency | 26.7 |
 | Developer ergonomics | 35.0 |
-| Access clarity | 88.9 |
+| Access clarity | 65.5 |
 
-**Agent readiness 48.2** — agent-ready (gated down from agent-native)
+**Agent readiness 49.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,7 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
@@ -183,6 +183,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
