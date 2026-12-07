@@ -64,22 +64,31 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Signathing provides free e-signature services allowing unlimited documents to be signed electronically with a certified audit trail. Users can upload PDFs, place signature fields, and send signing links without needing accounts. The platform offers a REST API, webhooks, and MCP tools for integration, supporting unlimited free signatures per month and pay‑as‑you‑go pricing thereafter. It targets freelancers, contractors, landlords, and small businesses, emphasizing ease of use, legal compliance, and open access.
+Signathing is a free e-signature service. Upload a PDF, place the fields, and send private signing links by email or text; signers need no account. Each signed document comes back as a certified PDF with an audit trail, and every signing event is entered in a public hash-chained evidence log. Sending and signing in the web app is free with no document cap, up to 25 signers on each document. The REST API, webhooks and a remote MCP server are free for the first 100 documents a month and metered from a prepaid balance after that.
 
-**Areas:** Company · E-Signature · Free · API · Document Management
+**Areas:** E-Signature · Free · Document Management · Electronic Signatures · API · Business Tools · Free Service
 
 ## Signathing on APIs.io
 
 Everything profiled for Signathing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/signathing-com/](https://apis.io/providers/signathing-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (5)
 
 - [Signathing API](https://apis.io/apis/signathing-com/signathing-api/) — Signathing API for e‑signature operations.
-- [Signathing API V1 API](https://apis.io/apis/signathing-com/signathing-api-v1-api/) — 100 documents a month are free. After that each document sent draws down a prepaid balance: $0.06 (101 to 500), $0.03 (501 to 3,000), $0.025 (3,001+).…
+- [Signathing Account API](https://apis.io/apis/signathing-com/signathing-com-account-api/) — The Account API from Signathing — 1 operation(s) for account.
+- [Signathing Documents API](https://apis.io/apis/signathing-com/signathing-com-documents-api/) — The Documents API from Signathing — 7 operation(s) for documents.
+- [Signathing Templates API](https://apis.io/apis/signathing-com/signathing-com-templates-api/) — The Templates API from Signathing — 4 operation(s) for templates.
+- [Signathing Usage API](https://apis.io/apis/signathing-com/signathing-com-usage-api/) — The Usage API from Signathing — 1 operation(s) for usage.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Signathing Agentic Access](https://apis.io/agentic-access/signathing-com/signathing-com-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -94,16 +103,23 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Signathing Com Context](https://apis.io/jsonld/signathing-com/signathing-com-context/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Signathing Openapi Overlay](https://apis.io/overlays/signathing-com/signathing-com-openapi-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [Signathing API Rules](https://apis.io/rules/signathing-com/signathing-com-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Signathing Authentication](https://apis.io/security/signathing-com/signathing-com-authentication/)
 - [Signathing Domain Security](https://apis.io/security/signathing-com/signathing-com-domain-security/)
 - [Signathing Trust Center](https://apis.io/security/signathing-com/signathing-com-trust-center/)
 - [Signathing Vulnerability Disclosure](https://apis.io/security/signathing-com/signathing-com-vulnerability-disclosure/)
@@ -121,7 +137,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://signathing.com)
 - [Documentation](https://signathing.com/developers)
 - [Pricing](https://signathing.com/pricing)
-- [Support](https://signathing.com/contact)
+- [Support](https://signathing.com/support)
 - [Blog](https://signathing.com/blog)
 - [Security](https://signathing.com/security)
 - [Compliance](https://signathing.com/security)
@@ -130,23 +146,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.9** — developing · rubric 0.28.0 · scored 2026-11-24
+**Kin Score 59.2** — strong · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 53.8 |
+| Contract quality | 55.0 |
 | Contract governance | 79.1 |
-| Operational transparency | 9.5 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 74.5 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 88.9 |
 
-**Agent readiness 36.9** — agent-ready
+**Agent readiness 48.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -155,7 +171,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
